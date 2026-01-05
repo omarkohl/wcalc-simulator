@@ -6,10 +6,10 @@ import json
 INPUT_FILE = "rolls.json"
 OUTPUT_FILE = "results.md"
 
-BASE_URL = "https://w.ratfr.de/#v=2&c=The+8-sided+die+will+show+an+8&d=We+roll+a+regular+D8+die+once+and+record+the+result.&s=eur&pn=Omar%2CBlaise&pb=10%2C10&ol=Yes%2CNo&pp=12.5%2C%2C20%2C"
+BASE_URL = "https://w.ratfr.de/#v=2&c=The+8-sided+die+will+show+an+8&d=We+roll+a+regular+D8+die+once+and+record+the+result.&s=eur&pn=Omar%2CBlaise&pb=5%2C10&ol=Yes%2CNo&pp=12.5%2C%2C20%2C"
 
-OMAR_PAYS = 1.26  # Omar pays Blaise when outcome is 8
-BLAISE_PAYS = 0.24  # Blaise pays Omar when outcome is not 8
+OMAR_PAYS = 0.63  # Omar pays Blaise when outcome is 8
+BLAISE_PAYS = 0.12  # Blaise pays Omar when outcome is not 8
 
 
 def main():
